@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+config.py
+token.txt
+state*.json
+context.json
+logs/
+rendered/
+*.log
+.DS_Store
