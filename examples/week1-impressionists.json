@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "series_line1": "博物馆系列·第一周",
+    "series_line2": "印象派回访",
+    "total": 15,
+    "source": "The Metropolitan Museum of Art Open Access (CC0)"
+  },
+  "works": [
+    {
+      "index": 1,
+      "artist_zh": "克劳德·莫奈",
+      "artist_orig": "Claude Monet",
+      "title_zh": "春日（果树开花）",
+      "title_en": "Spring (Fruit Trees in Bloom)",
+      "date": "1873",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 437106,
+      "appreciation_short": "阿让特伊的春日，果树种类已无从辨认——花冠不是描出来的，而是色点的振动。整幅画没有一处黑色阴影，影子也是彩色的。1926 年遗赠入藏，是大都会收藏的第一幅莫奈。"
+    },
+    {
+      "index": 2,
+      "artist_zh": "克劳德·莫奈",
+      "artist_orig": "Claude Monet",
+      "title_zh": "圣阿德雷斯的花园",
+      "title_en": "Garden at Sainte-Adresse",
+      "date": "1867",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 437133,
+      "appreciation_short": "二十六岁的莫奈站在父亲二楼窗口俯瞰，把露台、海与天处理成三段高调色带，平面大胆得像日本版画。画面的晴朗与他当时的窘迫形成对照——青年莫奈的宣言。"
+    },
+    {
+      "index": 3,
+      "artist_zh": "皮埃尔-奥古斯特·雷诺阿",
+      "artist_orig": "Pierre-Auguste Renoir",
+      "title_zh": "夏庞蒂埃夫人与她的孩子们",
+      "title_en": "Madame Georges Charpentier and Her Children",
+      "date": "1878",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 438815,
+      "appreciation_short": "雷诺阿的成名作：出版商夫人的日式客厅里，印象派的光被装进官方肖像的规格。1879 年沙龙的显要位置一举打开资产阶级肖像市场——印象派征服沙龙的一刻。"
+    },
+    {
+      "index": 4,
+      "artist_zh": "皮埃尔-奥古斯特·雷诺阿",
+      "artist_orig": "Pierre-Auguste Renoir",
+      "title_zh": "根西岛穆兰于埃湾的山丘",
+      "title_en": "Hills around the Bay of Moulin Huet, Guernsey",
+      "date": "1883",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 437431,
+      "appreciation_short": "意大利之行后，雷诺阿对印象派的松散开始不满，在根西岛的礁石上寻找更坚实的结构。笔触粗粝、色彩如织锦——与五年前那幅沙龙肖像对照看，转身一目了然。"
+    },
+    {
+      "index": 5,
+      "artist_zh": "埃德加·德加",
+      "artist_orig": "Edgar Degas",
+      "title_zh": "赌气",
+      "title_en": "Sulking",
+      "date": "约 1870",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 436162,
+      "appreciation_short": "德加早年的室内心理剧：细节精确得像蒂索，主题却始终暧昧，他不给「赌气」的任何缘由。两个人同处一室，目光各奔东西——戏剧性全在留白里。"
+    },
+    {
+      "index": 6,
+      "artist_zh": "亨利·勒罗尔",
+      "artist_orig": "Henry Lerolle",
+      "title_zh": "管风琴排练",
+      "title_en": "The Organ Rehearsal",
+      "date": "1885",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 436880,
+      "appreciation_short": "教堂唱诗班楼座上，画家的妻子与姐妹们戴着同款帽子，连襟肖松弹着管风琴，画家本人在左侧向外凝视。全周尺幅最大（3.6 米宽），留意左下角的自画像。"
+    },
+    {
+      "index": 7,
+      "artist_zh": "卡米耶·毕沙罗",
+      "artist_orig": "Camille Pissarro",
+      "title_zh": "蒙马特大道，冬日清晨",
+      "title_en": "The Boulevard Montmartre on a Winter Morning",
+      "date": "1897",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 437310,
+      "appreciation_short": "六十七岁的毕沙罗住进蒙马特大道旁的饭店，从窗口画了 16 幅城市光影。冬日清晨，灰蓝空气里人群与车辆化作色点——用莫奈式的系列方法，画他一生最现代的题材。"
+    },
+    {
+      "index": 8,
+      "artist_zh": "卡米耶·毕沙罗",
+      "artist_orig": "Camille Pissarro",
+      "title_zh": "蓬图瓦兹的雅莱山丘",
+      "title_en": "Jalais Hill, Pontoise",
+      "date": "1867",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 437299,
+      "appreciation_short": "左拉为它写道：「这是现代的乡村……画家的气质从平凡现实中提炼出生命与力量的诗。」道路与山丘的曲线组织画面——找一找路上散步的人，他们是这片乡村的主人。"
+    },
+    {
+      "index": 9,
+      "artist_zh": "阿尔弗雷德·西斯莱",
+      "artist_orig": "Alfred Sisley",
+      "title_zh": "维尔纳夫-拉-加雷纳的桥",
+      "title_en": "The Bridge at Villeneuve-la-Garenne",
+      "date": "1872",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 437680,
+      "appreciation_short": "印象派中最纯粹的风景画家，画新建的悬索桥——现代性的象征。桥的几何秩序与水面的光斑互为表里。1872 年，《印象·日出》同年，这是那一年最明净的注脚。"
+    },
+    {
+      "index": 10,
+      "artist_zh": "保罗·塞尚",
+      "artist_orig": "Paul Cézanne",
+      "title_zh": "玩牌者",
+      "title_en": "The Card Players",
+      "date": "1890–92",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 435868,
+      "appreciation_short": "五幅《玩牌者》系列的第一幅：普罗旺斯农工逐个写生，再在画布上拼构，姿态如墙上四支烟斗各归其位。「把印象派做成像博物馆艺术一样坚固」——两个牌手之间的沉默最有重量。"
+    },
+    {
+      "index": 11,
+      "artist_zh": "保罗·塞尚",
+      "artist_orig": "Paul Cézanne",
+      "title_zh": "圣维克多山",
+      "title_en": "Mont Sainte-Victoire",
+      "date": "约 1902–06",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 435878,
+      "appreciation_short": "塞尚一生画了约八十次圣维克多山。这一幅作于生命最后几年，山体由色块的冷暖推移「建造」出来，风景逼近抽象——毕加索与布拉克几年后将从这里出发。"
+    },
+    {
+      "index": 12,
+      "artist_zh": "贝尔特·莫里索",
+      "artist_orig": "Berthe Morisot",
+      "title_zh": "粉红裙",
+      "title_en": "The Pink Dress",
+      "date": "约 1870",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 438009,
+      "appreciation_short": "莫里索毁掉了大半早年作品，《粉红裙》是少数幸存者。布朗什回忆：「整幅画布都是明亮的……已经从自然中剔除了阴影与半调。」粉红裙的褶皱几乎消融在光里。"
+    },
+    {
+      "index": 13,
+      "artist_zh": "埃德加·德加",
+      "artist_orig": "Edgar Degas",
+      "title_zh": "泰奥多尔·戈比拉尔夫人",
+      "title_en": "Madame Théodore Gobillard",
+      "date": "1869",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 436149,
+      "appreciation_short": "画中人是莫里索的长姐伊芙。卡萨特说它「很像维米尔的风格，非常安静而沉稳」。未完成状态反而让光线在裙摆与墙面之间自由呼吸——与上一幅并看，是印象派女性圈子的亲密图景。"
+    },
+    {
+      "index": 14,
+      "artist_zh": "爱德华·马奈",
+      "artist_orig": "Édouard Manet",
+      "title_zh": "泛舟",
+      "title_en": "Boating",
+      "date": "1874",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 436947,
+      "appreciation_short": "马奈拒绝参加第一届印象派展，却在此画全盘接受明亮色调与速写笔触，又借日本版画的大色块与强对角线裁切船帆。卡萨特称它「绘画的终极之作」。"
+    },
+    {
+      "index": 15,
+      "artist_zh": "爱德华·马奈",
+      "artist_orig": "Édouard Manet",
+      "title_zh": "莫奈一家在阿让特伊的花园",
+      "title_en": "The Monet Family in Their Garden at Argenteuil",
+      "date": "1874",
+      "museum_zh": "大都会艺术博物馆藏",
+      "met_object_id": 436965,
+      "appreciation_short": "1874 年的阿让特伊：马奈画莫奈一家，莫奈画马奈作画，雷诺阿借了颜料在旁画《莫奈夫人与她的儿子》。三位画家、一个花园、一个夏天——全周以莫奈开场，以马奈笔下的莫奈收束。"
+    }
+  ]
+}
